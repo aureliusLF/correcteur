@@ -1,0 +1,7 @@
+{
+  "uuid": "correcteur-focus@correcteur.local",
+  "name": "Correcteur — focus",
+  "description": "Donne le focus à la fenêtre du correcteur orthographique local quand elle s'ouvre (et à elle seule).",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "version": 2
+}
